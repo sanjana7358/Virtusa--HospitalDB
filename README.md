@@ -39,10 +39,13 @@ Project Structure
 
 Hospital-Management-SQL/
 │
-├── schema.sql
-├── insert_data.sql
-├── queries.sql
+├── Hospital.sql
 └── README.md
+└──query1-output.sql
+└──query2-output.sql
+└──query3-output.sql
+└──query4-output.sql
+└──query5-output.sql
 
 ---
 
